@@ -1,2 +1,2 @@
 # Repositorio-Nuevo
-Aprender bien
+Aprender en Codedex mi primer repositorio.
