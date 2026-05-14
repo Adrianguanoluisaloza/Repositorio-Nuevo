@@ -1,2 +1,3 @@
 # Repositorio-Nuevo
-Aprender bien
+Aprender en Codedex mi primer repositorio.
+Cambio de prueba para el commit.
